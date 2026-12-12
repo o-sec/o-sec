@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264" fill="none">
+  <rect x="2" y="2" width="1196" height="260" rx="6" fill="#060608" stroke="#5E666E" stroke-width="1.6"/>
+  <rect x="2" y="2" width="1196" height="36" rx="6" fill="#101215"/>
+  <line x1="2" y1="38" x2="1198" y2="38" stroke="#FF1A24" stroke-width="1.5"/>
+  <rect x="20" y="15" width="10" height="10" fill="#FF1A24"/>
+  <rect x="38" y="15" width="10" height="10" fill="#5E666E"/>
+  <rect x="56" y="15" width="10" height="10" fill="#CFD6DC"/>
+  <text x="82" y="24" fill="#CFD6DC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.2">osec403@o-sec :: /profile/whoami</text>
+  <text x="1174" y="24" text-anchor="end" fill="#FF1A24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.4">RED TEAM // OFFSEC</text>
+
+  <text x="36" y="78" fill="#FF1A24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">$</text>
+  <text x="54" y="78" fill="#CFD6DC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">whoami --verbose</text>
+  <text x="36" y="110" fill="#CFD6DC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">HANDLE : osec403 ( o-sec ) // Offensive Security Enthusiast &amp; Red Teamer</text>
+  <text x="36" y="138" fill="#CFD6DC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">INTRESET : Web Attacks . Network Pentesting . Privesc . Windows Active Directory Pentesting . OSINT . All Offensive Stuff</text>
+  <text x="36" y="166" fill="#CFD6DC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">LANGUAGES : Python . Bash . Powershell . C . JavaScript . C#</text>
+  <text x="36" y="194" fill="#CFD6DC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">WRITEUPS : medium.com/@osec403 // LABS: HackTheBox . TryHackMe . OverTheWire . PicoCTF</text>
+  <text x="36" y="232" fill="#FF1A24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">&gt; Building offensive security tooling, Doing Security Research, and Writing writups..</text>
+</svg>
