@@ -60,16 +60,18 @@
 
 ### Top Repositories
 
-| Repository                                                              | Focus                                                                                                                    | Stack             |
-| :---------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------- | :---------------- |
-| [**`XferVault`**](https://github.com/o-sec/XferVault)                   | Curated command vault for red-team and pentest file transfers                                                            | Web               |
-| [**`QuickLinIR`** ](https://github.com/o-sec/QuickLinIR)                | a lightweight CLI utility designed to assist with rapid initial incident response and compromise triage on Linux systems | Python            |
-| [**`CVE-2026-41452-poc`**](https://github.com/o-sec/CVE-2026-41452-poc) | Krayin CRM Admin Account Takeover via Middleware Bypass proof-of-concept                                                 | Bash              |
-| [**`CVE-2024-48990`**](https://github.com/o-sec/CVE-2024-48990)         | Local privilege escalation proof-of-concept exploit targeting `needrestart`                                              | Bash              |
-| [**`DNX`**](https://github.com/o-sec/DNX)                               | DNS-based data exfiltration utility                                                                                      | Python            |
-| [**`BetweenUs`**](https://github.com/o-sec/BetweenUs)                   | ARP-poisoning man-in-the-middle utility                                                                                  | Python            |
-| [**`md2html`**](https://github.com/o-sec/md2html)                       | Markdown to HTML Converter                                                                                               | Python            |
-| [**`powervoodoo`**](https://github.com/o-sec/powervoodoo)               | rapidly deploy reverse shells with minimal setup                                                                         | Bash / Powershell |
+| Repository                                                              | Focus                                                                                                                    | Stack                    |
+| :---------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------- | :----------------------- |
+| [**`OctoSINT`**](https://github.com/o-sec/OctoSINT)                     | A local-first OSINT investigation workspace built around an interactive link graph.                                      | html / css / js / python |
+| [**`NemesIIS-Exploit`**](https://github.com/o-sec/NemesIIS-Exploit)     | Pre-authentication remote code execution proof of concept for Microsoft IIS / ASP.NET Framework 4.x. AKA "NemesIIS"      | python                   |
+| [**`XferVault`**](https://github.com/o-sec/XferVault)                   | Curated command vault for red-team and pentest file transfers                                                            | Web                      |
+| [**`QuickLinIR`** ](https://github.com/o-sec/QuickLinIR)                | a lightweight CLI utility designed to assist with rapid initial incident response and compromise triage on Linux systems | Python                   |
+| [**`CVE-2026-41452-poc`**](https://github.com/o-sec/CVE-2026-41452-poc) | Krayin CRM Admin Account Takeover via Middleware Bypass proof-of-concept                                                 | Bash                     |
+| [**`CVE-2024-48990`**](https://github.com/o-sec/CVE-2024-48990)         | Local privilege escalation proof-of-concept exploit targeting `needrestart`                                              | Bash                     |
+| [**`DNX`**](https://github.com/o-sec/DNX)                               | DNS-based data exfiltration utility                                                                                      | Python                   |
+| [**`BetweenUs`**](https://github.com/o-sec/BetweenUs)                   | ARP-poisoning man-in-the-middle utility                                                                                  | Python                   |
+| [**`md2html`**](https://github.com/o-sec/md2html)                       | Markdown to HTML Converter                                                                                               | Python                   |
+| [**`powervoodoo`**](https://github.com/o-sec/powervoodoo)               | rapidly deploy reverse shells with minimal setup                                                                         | Bash / Powershell        |
 
 
 
